@@ -1,0 +1,340 @@
+
+body {
+    margin: 0;
+    background-color: #FFF8F5;
+    color: #452D3B;
+    font-family: Arial, sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    color: #5C2638;
+}
+
+.flexContainer {
+    display: flex;
+}
+
+.flexItem {
+    width: 100%;
+}
+
+header {
+    background-color: #F2D6DC;
+    padding: 20px 4%;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    margin-left: auto;
+}
+
+nav a {
+    color: #452D3B;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 15px;
+}
+
+nav a:hover {
+    color: black;
+}
+
+footer {
+    background-color: #5C2638;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+.hero {
+    background-color: #F8E8E8;
+    padding: 40px 5%;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero h2 {
+    font-size: 64px;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 22px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.hero img {
+    width: 100%;
+    border-radius: 16px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #5C2638;
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.button:hover {
+    background-color: #452D3B;
+}
+
+.services {
+    padding: 40px 5%;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 48px;
+    margin-bottom: 40px;
+}
+
+.services .flexContainer {
+    gap: 40px;
+}
+
+.serviceCard {
+    background-color: #F2D6DC;
+    padding: 30px;
+    border-radius: 16px;
+}
+
+.serviceCard h3 {
+    font-size: 32px;
+}
+
+.serviceCard p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.serviceCard .button {
+    margin-top: 15px;
+}
+
+.about {
+    background-color: #F8E8E8;
+    padding: 40px 5%;
+    align-items: center;
+    gap: 40px;
+}
+
+.about img {
+    width: 100%;
+    border-radius: 16px;
+}
+
+.about h2 {
+    font-size: 48px;
+}
+
+.about p {
+    font-size: 22px;
+    line-height: 1.6;
+}
+
+table {
+    width: 90%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #5C2638;
+    color: white;
+    font-size: 24px;
+    padding: 25px;
+    text-align: left;
+}
+
+td {
+    font-size: 20px;
+    padding: 25px;
+    text-align: left;
+    border-bottom: 2px solid #F2D6DC;
+}
+
+.pricing {
+    padding: 40px 5%;
+    text-align: center;
+}
+
+.pricing h2 {
+    font-size: 56px;
+    margin-bottom: 15px;
+}
+
+.pricing p {
+    font-size: 22px;
+}
+
+.nailCare {
+    background-color: #F8E8E8;
+    padding: 40px 5%;
+    align-items: center;
+    gap: 40px;
+}
+
+.nailCare h2 {
+    font-size: 48px;
+}
+
+.nailCare li {
+    font-size: 22px;
+    line-height: 2.5;
+}
+
+.nailCare img {
+    width: 100%;
+    border-radius: 16px;
+}
+
+.contact {
+    padding: 20px 5% 80px;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+.appointment {
+    background-color: white;
+    border: 2px solid #F2D6DC;
+    border-radius: 16px;
+    padding: 40px;
+}
+
+.appointment h2 {
+    font-size: 36px;
+}
+
+.appointment p {
+    font-size: 18px;
+}
+
+.contactIntro {
+    text-align: center;
+    padding: 40px 5%;
+}
+
+.contactIntro h2 {
+    font-size: 56px;
+    margin-bottom: 15px;
+}
+
+.contactIntro p {
+    font-size: 22px;
+}
+
+form button {
+    width: 100%;
+    background-color: #5C2638;
+    color: white;
+    padding: 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+    margin-top: 30px;
+}
+
+form button:hover {
+    background-color: #452D3B;
+}
+
+form label {
+display: block;
+    font-size: 20px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+form input,
+form textarea {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: #FFF8F5;
+    border: 1px solid #B89BA4;
+    border-radius: 8px;
+    font-size: 18px;
+    box-sizing: border-box;
+}
+
+form textarea {
+    height: 150px;
+}
+
+.contactInfo {
+    background-color: #F2D6DC;
+    padding: 40px;
+    border-radius: 16px;
+}
+
+.contactInfo h2 {
+    font-size: 32px;
+}
+
+.contactInfo h3 {
+    font-size: 26px;
+}
+
+.contactInfo p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.contact .flexItem img {
+    display: block;
+    width: 220px;
+    margin: 60px auto 0;
+}
+
+@media screen and (max-width: 768px) {
+
+    .flexContainer {
+        flex-direction: column;
+    }
+
+    .flexItem {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    header {
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 36px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .contact {
+        gap: 30px;
+    }
+
+}
+
+@media (max-width: 768px) {
+    table {
+        width: 100%;
+    }
+
+    th, td {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
